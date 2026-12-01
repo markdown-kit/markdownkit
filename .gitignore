@@ -52,10 +52,6 @@ pids/
 temp/
 *.tmp
 
-# Coverage directory used by tools like istanbul
-coverage/
-.nyc_output/
-
 # OXC cache
 .oxlintcache
 
@@ -84,9 +80,3 @@ OXLINT_MDX_INTEGRATION.md
 enhancement.md
 unformatted-text.md
 formatted-text.md
-test/cases/draft-quality/input.txt
-test/cases/draft-header/input.txt
-test/cases/plugins/input.txt
-test/cases/quiet/input.txt
-test/cases/recursive/sub/nested.txt
-test/cases/semantic/input.txt

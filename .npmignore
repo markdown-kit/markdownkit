@@ -52,10 +52,6 @@ pids/
 temp/
 *.tmp
 
-# Coverage directory used by tools like istanbul
-coverage/
-.nyc_output/
-
 # OXC cache
 .oxlintcache
 
